@@ -1,0 +1,32 @@
+﻿education_id,school,major,degree,start_date,end_date,subject_name,gpa,semester
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Nhập môn lập trình,8.4,Summer 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Tiếng Anh 1.1,7.9,Summer 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Nhập môn Công nghệ thông tin,9.4,Summer 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Kỹ năng học tập,7.1,Summer 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Giáo dục thể chất,7.7,Fall 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Nhập môn xử lý dữ liệu,8.1,Fall 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Phân tích dữ liệu cơ bản,7.2,Fall 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,SQL Cơ bản,9.2,Fall 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Tiếng Anh 1.2,7.3,Fall 2025
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Giáo dục chính trị,9.2,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Phân tích dữ liệu nâng cao,6.2,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Trực quan dữ liệu cơ bản,6.6,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Câu chuyện dữ liệu,7.6,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Dự án mẫu (XLDL),7.7,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Tiếng Anh 2.1,7.7,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Kỹ năng phát triển bản thân,7.7,Spring 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,SQL Nâng cao,7.1,Summer 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Trực quan dữ liệu nâng cao,6.6,Summer 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Dự án 1 (XLDL),8.2,Summer 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Lập trình Python,7.5,Summer 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Phân tích dữ liệu với NumPy,8.0,Summer 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Tiếng Anh 2.2,7.8,Summer 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Kho dữ liệu,,Fall 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Phân tích dữ liệu với Pandas,7.9,Fall 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Trực quan dữ liệu với Python,,Fall 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Trực quan dữ liệu với Tableau,,Fall 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Kỹ năng làm việc,,Fall 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Khởi sự doanh nghiệp,8.5,Fall 2026
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Thực tập tốt nghiệp (XLDL),,Chưa xác định
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Dự án tốt nghiệp (XLDL),,Chưa xác định
+EDU001,Trường Cao đẳng FPT Polytechnic,Xử lý dữ liệu,Cao đẳng,2025,,Pháp luật,10.0,Summer 2026
