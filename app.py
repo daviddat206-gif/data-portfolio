@@ -1,13 +1,16 @@
 import streamlit as st
 
 import intro, overview, project_detail, project_filter, radar
+import dashboard
 
 st.set_page_config(page_title="Hồ sơ năng lực Data Analyst", page_icon="📊", layout="wide")
 
 intro.render_banner()
+f = dashboard.sidebar_filters()   # bộ lọc dùng chung cho các tab 5-9
 
-t0, t1, t2, t3, t4 = st.tabs(["👤 Giới thiệu", "1. Tổng quan kỹ năng", "2. Radar năng lực",
-                              "3. Lọc dự án", "4. Chi tiết dự án"])
+t0, t1, t2, t3, t4, t5, t6, t7, t8, t9 = st.tabs([
+    "👤 Giới thiệu", "1. Tổng quan kỹ năng", "2. Radar năng lực", "3. Lọc dự án", "4. Chi tiết dự án",
+    "5. KPI cá nhân", "6. Kết quả học tập", "7. Phát triển kỹ năng", "8. Năng lực nổi bật", "9. Chứng chỉ & dự án"])
 with t0:
     intro.render()
 with t1:
@@ -18,3 +21,13 @@ with t3:
     project_filter.render()
 with t4:
     project_detail.render()
+with t5:
+    dashboard.render_kpi(f)
+with t6:
+    dashboard.render_study(f)
+with t7:
+    dashboard.render_skills(f)
+with t8:
+    dashboard.render_competency(f)
+with t9:
+    dashboard.render_cert_project(f)
