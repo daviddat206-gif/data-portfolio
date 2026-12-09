@@ -430,7 +430,7 @@ def _criterion(kind, arg, skills, grades) -> float:
     return np.nan
 
 
-st.warning(msg)(f: dict):
+def render_competency(f: dict):
     st.header("8. Năng lực nổi bật")
     skills, grades = load_skills(), load_grades()
     rows, scores = [], {}
