@@ -430,7 +430,7 @@ def _criterion(kind, arg, skills, grades) -> float:
     return np.nan
 
 
-def render_competency(f: dict):
+st.warning(msg)(f: dict):
     st.header("8. Năng lực nổi bật")
     skills, grades = load_skills(), load_grades()
     rows, scores = [], {}
@@ -454,8 +454,10 @@ def render_competency(f: dict):
     cols = st.columns(3)
     for i, medal in enumerate(["🥇", "🥈", "🥉"]):
         if i < len(rank):
-            cols[i].metric(f"{medal} Top {i + 1}", rank.loc[i, "Nhóm năng lực"], f"{rank.loc[i, 'Điểm tổng hợp']:.1f}/100", delta_color="off")
-
+            with cols[i], st.container(border=True, height=170):
+                 st.caption(f"{medal} Top {i + 1}")
+                 st.markdown(f"### {rank.loc[i, 'Nhóm năng lực']}")
+                 st.markdown(f":gray[↑ {rank.loc[i, 'Điểm tổng hợp']:.1f}/100]")
     c1, c2 = st.columns(2)
     fig = px.bar(rank, x="Điểm tổng hợp", y="Nhóm năng lực", orientation="h", text="Điểm tổng hợp", color="Điểm tổng hợp",
                  color_continuous_scale="Tealgrn", title="Xếp hạng năng lực", hover_data=["Hạng"], range_x=[0, 100])
