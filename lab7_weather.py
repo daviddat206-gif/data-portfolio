@@ -166,12 +166,14 @@ def _map_figure(day_df, metric_col, metric_label, color_scale):
 
 def render(embedded=False):
     """embedded=True: dùng bên trong trang chi tiết dự án (không in tiêu đề lớn)."""
+    # tiền tố key riêng cho từng nơi gọi, tránh trùng key khi render() chạy 2 lần trên cùng một trang
+    kp = "lab7_emb" if embedded else "lab7"
     if not embedded:
         st.header("12. Lab 7 - Bản đồ và thời tiết Hải Phòng")
     st.caption(f"Dữ liệu: Open-Meteo API, 27 khu vực của Hải Phòng cũ và Hải Dương cũ. Mã nguồn: {REPO_URL}")
 
     top_l, top_r = st.columns([4, 1])
-    if top_r.button("🔄 Làm mới dữ liệu", key="lab7_refresh"):
+    if top_r.button("🔄 Làm mới dữ liệu", key=f"{kp}_refresh"):
         status, ok = ensure_weather_csv(force=True)
         load_weather.clear()
         st.session_state["lab7_status"] = status
@@ -187,16 +189,16 @@ def render(embedded=False):
 
     f1, f2 = st.columns(2)
     groups = f1.multiselect("Khu vực hành chính", ["Hải Phòng cũ", "Hải Dương cũ"],
-                            default=["Hải Phòng cũ", "Hải Dương cũ"], key="lab7_groups")
+                            default=["Hải Phòng cũ", "Hải Dương cũ"], key=f"{kp}_groups")
     area_options = sorted(weather.loc[weather["group"].isin(groups), "area"].unique())
     selected_areas = f2.multiselect("Quận / huyện / thành phố", area_options, default=area_options,
-                                    key=f"lab7_areas_{'_'.join(groups)}")
+                                    key=f"{kp}_areas_{'_'.join(groups)}")
 
     g1, g2 = st.columns(2)
     d_min, d_max = weather["date"].min().date(), weather["date"].max().date()
     today = min(max(date.today(), d_min), d_max)
-    selected_date = g1.slider("Ngày xem trên bản đồ", min_value=d_min, max_value=d_max, value=today, key="lab7_date")
-    metric_label = g2.selectbox("Chỉ số hiển thị", list(METRICS.keys()), key="lab7_metric")
+    selected_date = g1.slider("Ngày xem trên bản đồ", min_value=d_min, max_value=d_max, value=today, key=f"{kp}_date")
+    metric_label = g2.selectbox("Chỉ số hiển thị", list(METRICS.keys()), key=f"{kp}_metric")
     metric_col, color_scale = METRICS[metric_label]
 
     if not selected_areas:
@@ -218,22 +220,22 @@ def render(embedded=False):
     tab_map, tab_trend, tab_data = st.tabs(["🗺️ Bản đồ", "📈 Xu hướng", "📋 Dữ liệu"])
 
     with tab_map:
-        st.plotly_chart(_map_figure(day_df, metric_col, metric_label, color_scale), key="lab7_map")
+        st.plotly_chart(_map_figure(day_df, metric_col, metric_label, color_scale), key=f"{kp}_map")
         st.caption(f"Thời tiết ngày {selected_date:%d/%m/%Y}")
 
     with tab_trend:
         trend_areas = st.multiselect("So sánh các khu vực", selected_areas, default=selected_areas[:3],
-                                     key=f"lab7_trend_{'_'.join(groups)}")
+                                     key=f"{kp}_trend_{'_'.join(groups)}")
         if trend_areas:
             trend_df = filtered[filtered["area"].isin(trend_areas)]
             fig_line = px.line(trend_df, x="date", y=metric_col, color="area", markers=True,
                                labels={"date": "Ngày", metric_col: metric_label, "area": "Khu vực"},
                                title=f"{metric_label} theo ngày")
-            st.plotly_chart(fig_line, key="lab7_line")
+            st.plotly_chart(fig_line, key=f"{kp}_line")
             rain_df = trend_df.groupby("date", as_index=False)["rain"].mean()
             fig_rain = px.bar(rain_df, x="date", y="rain", labels={"date": "Ngày", "rain": "Mưa trung bình (mm)"},
                               title="Lượng mưa trung bình của các khu vực đã chọn")
-            st.plotly_chart(fig_rain, key="lab7_rain")
+            st.plotly_chart(fig_rain, key=f"{kp}_rain")
         else:
             st.info("Chọn ít nhất một khu vực để xem xu hướng.")
 
@@ -244,7 +246,7 @@ def render(embedded=False):
         st.dataframe(show.sort_values("Khu vực"), hide_index=True)
         st.download_button("⬇️ Tải toàn bộ dữ liệu (CSV)",
                            data=filtered.to_csv(index=False, encoding="utf-8-sig").encode("utf-8-sig"),
-                           file_name="weather_daily_haiphong.csv", mime="text/csv", key="lab7_download")
+                           file_name="weather_daily_haiphong.csv", mime="text/csv", key=f"{kp}_download")
 
 
 if __name__ == "__main__":
