@@ -1,16 +1,15 @@
 ﻿skill_id,skill_name,skill_category,experience_months,last_used_date,project_id
 SK001,Microsoft Excel,Data Analysis,4,2026-10-16,PRJ001
-SK001,Microsoft Excel,Data Analysis,4,2026-10-16,PRJ002
-SK002,SQL Server,Database,3,2026-10-06,PRJ003
+SK002,SQL Server,Database,3,2026-10-06,PRJ001
 SK003,Python,Programming,1,2026-10-27,PRJ002
-SK003,Python,Programming,1,2026-10-27,PRJ004
+SK003,Python,Programming,1,2026-10-27,PRJ003
 SK004,Pandas,Data Analysis,1,2026-10-27,PRJ002
-SK004,Pandas,Data Analysis,1,2026-10-27,PRJ004
+SK004,Pandas,Data Analysis,1,2026-10-27,PRJ003
 SK005,Power BI,Data Visualization,3,2026-10-06,PRJ001
-SK005,Power BI,Data Visualization,3,2026-10-06,PRJ005
-SK006,Tableau,Data Visualization,1,2026-11-03,PRJ005
+SK006,Tableau,Data Visualization,1,2026-11-03,PRJ002
 SK007,Data Cleaning,Data Processing,3,2026-10-27,PRJ001
 SK007,Data Cleaning,Data Processing,3,2026-10-27,PRJ002
-SK007,Data Cleaning,Data Processing,3,2026-10-27,PRJ004
+SK007,Data Cleaning,Data Processing,3,2026-10-27,PRJ003
 SK008,Data Visualization,Data Analysis,2,2026-11-03,PRJ001
-SK008,Data Visualization,Data Analysis,2,2026-11-03,PRJ005
+SK008,Data Visualization,Data Analysis,2,2026-11-03,PRJ002
+SK008,Data Visualization,Data Analysis,2,2026-11-03,PRJ003

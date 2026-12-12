@@ -266,8 +266,10 @@ def _bai5():
 
 
 # ---------------------------------------------------------------------------
-def render():
-    st.header("11. Lab 8 - Học máy và trực quan hóa kết quả")
+def render(embedded=False):
+    """embedded=True: dùng bên trong trang chi tiết dự án (không in tiêu đề lớn)."""
+    if not embedded:
+        st.header("11. Lab 8 - Học máy và trực quan hóa kết quả")
     st.caption("Gồm 5 bài: confusion matrix, phân loại Iris, decision boundary và bài giá nhà Kaggle.")
     t1, t2, t3, t4, t5 = st.tabs(["Bài 1", "Bài 2", "Bài 3", "Bài 4", "Bài 5 - Giá nhà Kaggle"])
     with t1:

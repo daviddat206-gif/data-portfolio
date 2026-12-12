@@ -76,4 +76,8 @@ def load_projects() -> pd.DataFrame:
             "demo": csv_row["demo_url"] if csv_row is not None else "",
             "sample_csv": info["sample_csv"],
         })
-    return pd.DataFrame(out)
+    df = pd.DataFrame(out)
+    # giữ nguyên số nguyên / None (tránh pandas đổi thành float NaN khi chỉ một số dự án có số dòng, số cột)
+    df["rows"] = pd.Series([o["rows"] for o in out], dtype="object")
+    df["cols"] = pd.Series([o["cols"] for o in out], dtype="object")
+    return df

@@ -164,8 +164,10 @@ def _map_figure(day_df, metric_col, metric_label, color_scale):
     return fig
 
 
-def render():
-    st.header("12. Lab 7 - Bản đồ và thời tiết Hải Phòng")
+def render(embedded=False):
+    """embedded=True: dùng bên trong trang chi tiết dự án (không in tiêu đề lớn)."""
+    if not embedded:
+        st.header("12. Lab 7 - Bản đồ và thời tiết Hải Phòng")
     st.caption(f"Dữ liệu: Open-Meteo API, 27 khu vực của Hải Phòng cũ và Hải Dương cũ. Mã nguồn: {REPO_URL}")
 
     top_l, top_r = st.columns([4, 1])

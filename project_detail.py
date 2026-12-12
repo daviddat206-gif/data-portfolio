@@ -4,6 +4,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+import project_demos
 from data_loader import load_projects
 
 ROOT = Path(__file__).resolve().parent
@@ -60,3 +61,6 @@ def render():
             st.link_button(n, u)
     else:
         st.caption("Chưa có liên kết GitHub / Colab - thêm vào config.py nếu có.")
+
+    # Bản demo chạy trực tiếp (PRJ002: thời tiết Hải Phòng, PRJ003: giá nhà) - xem project_demos.py
+    project_demos.render_demo(pid)
