@@ -42,7 +42,7 @@ def load_skills() -> pd.DataFrame:
     return df
 
 
-@st.cache_data
+@st.cache_data(ttl=60)  # tự làm mới sau 60 giây để sửa config.py là thấy ngay
 def load_projects() -> pd.DataFrame:
     """Gộp: CSV CV + CSV kỹ năng (công nghệ) + config.PROJECTS (chi tiết)."""
     cv = pd.read_csv(DATA_DIR / "projects_tran_dinh_dat_cv.csv", encoding="utf-8-sig").fillna("")
